@@ -1,0 +1,24 @@
+{
+  "name": "netsentinel-dashboard",
+  "version": "4.2.0",
+  "description": "NetSentinel - AI-Powered Network Anomaly Detection System",
+  "main": "dashboard.html",
+  "scripts": {
+    "dev": "python -m http.server 8080",
+    "start": "python -m http.server 8080",
+    "serve": "python -m http.server 3000"
+  },
+  "keywords": [
+    "cybersecurity",
+    "anomaly-detection",
+    "network-monitoring",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
+
